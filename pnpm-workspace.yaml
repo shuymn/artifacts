@@ -2,21 +2,21 @@ packages:
   - packages/*
 
 catalog:
-  "@cloudflare/vitest-plugin": 1.8.1
-  "@cloudflare/workers-oauth-provider": 1.2.4
-  "@cloudflare/workers-types": 5.20261112.1
-  "@modelcontextprotocol/client": 2.4.0
-  "@modelcontextprotocol/server": 2.4.0
-  "@playwright/test": 1.65.1
-  "@types/node": 24.19.2
-  client-zip: 2.5.1
-  jose: 6.2.17
+  "@cloudflare/vitest-plugin": 1.13.2
+  "@cloudflare/workers-oauth-provider": 1.5.0
+  "@cloudflare/workers-types": 5.20261217.1
+  "@modelcontextprotocol/client": 2.6.0
+  "@modelcontextprotocol/server": 2.6.0
+  "@playwright/test": 1.66.1
+  "@types/node": 24.19.5
+  client-zip: 2.6.0
+  jose: 6.3.1
   jsonc-parser: 3.3.1
   mime: 4.1.2
-  oauth4webapi: 3.8.8
-  typescript: 7.0.2
-  vitest: 5.1.0
-  wrangler: 4.161.0
+  oauth4webapi: 3.8.9
+  typescript: 7.1.2
+  vitest: 5.1.2
+  wrangler: 4.177.0
   zod: 4.6.7
 
 # Wait three days (in minutes), matching the minimumReleaseAge of the shared Renovate preset.
